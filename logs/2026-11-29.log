@@ -1,0 +1,18 @@
+Starting topic generation
+{"timestamp": "2026-11-29T08:00:13.168309", "level": "INFO", "message": "Starting topic generation"}
+Generated unique topic
+{"timestamp": "2026-11-29T08:00:13.168844", "level": "INFO", "message": "Generated unique topic", "mbti": "ISFJ", "love_situation": "새로운 시작 고민 (concerns about new beginning)", "card_type": "numerology", "card_name": "2", "attempt": 1}
+Calling Claude API
+{"timestamp": "2026-11-29T08:00:13.196578", "level": "INFO", "message": "Calling Claude API"}
+Claude API error: Messages.create() got an unexpected keyword argument 'temperature'
+{"timestamp": "2026-11-29T08:00:13.196917", "level": "ERROR", "message": "Claude API error: Messages.create() got an unexpected keyword argument 'temperature'"}
+Calling Claude API
+{"timestamp": "2026-11-29T08:00:15.197357", "level": "INFO", "message": "Calling Claude API"}
+Claude API error: Messages.create() got an unexpected keyword argument 'temperature'
+{"timestamp": "2026-11-29T08:00:15.197749", "level": "ERROR", "message": "Claude API error: Messages.create() got an unexpected keyword argument 'temperature'"}
+Calling Claude API
+{"timestamp": "2026-11-29T08:00:17.198181", "level": "INFO", "message": "Calling Claude API"}
+Claude API error: Messages.create() got an unexpected keyword argument 'temperature'
+{"timestamp": "2026-11-29T08:00:17.198558", "level": "ERROR", "message": "Claude API error: Messages.create() got an unexpected keyword argument 'temperature'"}
+Pipeline failed: RetryError[<Future at 0x7b9fa34b0c50 state=finished raised TypeError>]
+{"timestamp": "2026-11-29T08:00:17.198915", "level": "ERROR", "message": "Pipeline failed: RetryError[<Future at 0x7b9fa34b0c50 state=finished raised TypeError>]"}
