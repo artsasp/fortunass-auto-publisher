@@ -16,3 +16,21 @@ Claude API error: Messages.create() got an unexpected keyword argument 'temperat
 {"timestamp": "2026-12-11T02:10:32.041578", "level": "ERROR", "message": "Claude API error: Messages.create() got an unexpected keyword argument 'temperature'"}
 Pipeline failed: RetryError[<Future at 0x6ffe4bfe0b10 state=finished raised TypeError>]
 {"timestamp": "2026-12-11T02:10:32.041759", "level": "ERROR", "message": "Pipeline failed: RetryError[<Future at 0x6ffe4bfe0b10 state=finished raised TypeError>]"}
+Starting topic generation
+{"timestamp": "2026-12-11T15:53:15.120624", "level": "INFO", "message": "Starting topic generation"}
+Generated unique topic
+{"timestamp": "2026-12-11T15:53:15.121118", "level": "INFO", "message": "Generated unique topic", "mbti": "ESTJ", "love_situation": "관계 패턴 반복 (repeating relationship patterns)", "card_type": "numerology", "card_name": "8", "attempt": 1}
+Calling Claude API
+{"timestamp": "2026-12-11T15:53:15.146719", "level": "INFO", "message": "Calling Claude API"}
+Claude API error: Messages.create() got an unexpected keyword argument 'temperature'
+{"timestamp": "2026-12-11T15:53:15.147109", "level": "ERROR", "message": "Claude API error: Messages.create() got an unexpected keyword argument 'temperature'"}
+Calling Claude API
+{"timestamp": "2026-12-11T15:53:17.147571", "level": "INFO", "message": "Calling Claude API"}
+Claude API error: Messages.create() got an unexpected keyword argument 'temperature'
+{"timestamp": "2026-12-11T15:53:17.148018", "level": "ERROR", "message": "Claude API error: Messages.create() got an unexpected keyword argument 'temperature'"}
+Calling Claude API
+{"timestamp": "2026-12-11T15:53:19.148477", "level": "INFO", "message": "Calling Claude API"}
+Claude API error: Messages.create() got an unexpected keyword argument 'temperature'
+{"timestamp": "2026-12-11T15:53:19.148867", "level": "ERROR", "message": "Claude API error: Messages.create() got an unexpected keyword argument 'temperature'"}
+Pipeline failed: RetryError[<Future at 0x78c07b044b90 state=finished raised TypeError>]
+{"timestamp": "2026-12-11T15:53:19.149185", "level": "ERROR", "message": "Pipeline failed: RetryError[<Future at 0x78c07b044b90 state=finished raised TypeError>]"}
